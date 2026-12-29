@@ -1,0 +1,17 @@
+{
+ "name": "seq4_dfit_occworld",
+ "group": "P4_SEQ",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than repeating the last scan",
+ "metric": "val IoU of occupied cells, 0.5-2 s ahead",
+ "value": 0.4697,
+ "chance": 0.3949,
+ "first10_loss": 0.71105,
+ "last10_loss": 0.41768,
+ "gpu_h": 0.046,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 19:27",
+ "notes": "DFIT-OccWorld (Zhang et al. 2024): future occupancy by warping the present one; static cells follow the ego motion, moving cells a predicted voxel flow, plus a new-cell residual; per step [0.551, 0.485, 0.44, 0.402], reference [0.46, 0.401, 0.37, 0.349]; last scan moved with the ego motion 0.4406 (information); 976 train / 484 val windows, 12000 steps, batch 16; peak VRAM 1.0 GiB; seed 777"
+}
